@@ -1,5 +1,15 @@
-# **R-functions**
-- [Get or Set work folder path](#get-or-set-work-folder-path)
+# **Information Retrieval with R functions**
+***
+* ##  [Get or Set work folder path](#get-or-set-work-folder-path)
+* ##  [Read file](#read-file)
+* ##  [Transforming Text](#transforming-text)
+* ##  [Pre-processing data](#pre-processing-data)
+* ##  [Matrix with documents and terms](#matrix-with-documents-and-terms)
+* ##  [tf-idf](#tf-idf)
+* ##  [Calculate distance for documents](#calculate-distance-for-documents)
+* ##  [Cluster documents by using KMeans algorithm](#cluster-documents-by-using-KMeans-algorithm)
+* ##  [Calculate similarity](#calculate-similarity)
+* ##  [Demo](#demo-cluster-sentences-then-summarize)
 
 ## Get or Set work folder path
 ```
