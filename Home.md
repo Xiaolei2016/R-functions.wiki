@@ -1,4 +1,6 @@
 # **R-functions**
+- [Get or Set work folder path](#get-or-set-work-folder-path)
+
 ## Get or Set work folder path
 ```
 # get work folder path
